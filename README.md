@@ -3,7 +3,7 @@
 <img width="531" height="377" alt="image" src="https://github.com/user-attachments/assets/d687401e-aa8c-43df-b00a-fe5003bd9f2e" />
 
 
-Software Tool that allows you to block and unblock your KBM (Keyboard and Mouse) with key combinations like Ctrl + K (to block/unblock keyboard) and Ctrl + N (to block/unblock your mouse), this is useful if you have stupid annoying ppl around you or if you want to left your pc/laptop far away for a while and avoid stalkers/spies in ur environment.
+Software Tool that allows you to block and unblock your KBM (Keyboard and Mouse) with key combinations like Ctrl + K (to block/unblock keyboard) and Ctrl + M (to block/unblock your mouse), this is useful if you have stupid annoying ppl around you or if you want to left your pc/laptop far away for a while and avoid stalkers/spies in ur environment.
 
 # Guide installation
 You can download or extract this file by using the command:
