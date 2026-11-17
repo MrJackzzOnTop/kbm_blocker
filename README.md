@@ -14,7 +14,7 @@ or just download it as zip.
 # How to use?
 If you are using linux, it is recommended to install python, open the terminal and just run:
 
-python kbm_blocker-linux.py (IT WORKS ON WINDOWS ALSO)
+python kbm_blocker-linux.py (having installed the required libraries)
 
 But if you are using windows and you dont want to install/use python for this program, you can just download and open the .exe file on Releases category.
 
