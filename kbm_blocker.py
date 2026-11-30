@@ -190,12 +190,12 @@ class KBMBlocker(QMainWindow):
         github_layout = QHBoxLayout(github_bar)
         github_layout.setContentsMargins(0, 0, 0, 0)
         
-        github_link = QPushButton("https://github.com/mrjackzzontop")
+        github_link = QPushButton("https://lunaristeam.net")
         github_link.setFlat(True)
         github_link.setStyleSheet("color: #888888; font-size: 15px;")
         github_link.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
         github_layout.addWidget(github_link)
-        github_link.clicked.connect(lambda: QDesktopServices.openUrl(QUrl("https://github.com/mrjackzzontop")))
+        github_link.clicked.connect(lambda: QDesktopServices.openUrl(QUrl("https://lunaristeam.net")))
         main_layout.addWidget(github_bar)
         
         self.setCentralWidget(container)
